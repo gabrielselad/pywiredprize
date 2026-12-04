@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void count_zeros() {
-    int n = 102030;
-    int zeros = 0;
-    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
-}
-
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -21,25 +14,16 @@ void bit_flip() {
     (void)flipped;
 }
 
-void sum_evens() {
-    int values[5] = {2, 4, 6, 8, 10};
-    int acc = 0;
-    for (int i = 0; i < 5; ++i) acc += values[i];
-    (void)acc;
-}
-
 extern "C" int lucid_canyon();
-extern "C" void vivid_bridge();
-extern "C" void cedar_prism();
-extern "C" void misty_fjord();
+extern "C" void mellow_ember();
+extern "C" void lucid_ripple();
+extern "C" void ivory_harbor();
 
 int main() {
-    count_zeros();
     sum_pair();
     bit_flip();
-    sum_evens();
-    vivid_bridge();
-    cedar_prism();
-    misty_fjord();
+    mellow_ember();
+    lucid_ripple();
+    ivory_harbor();
     return lucid_canyon();
 }
